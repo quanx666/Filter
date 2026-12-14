@@ -41,7 +41,7 @@ function ISP_ValidCheck(para) {
 }
 
 function Area_check(para) {
-  if (para == "中国") {
+  if (para == "中华民国") {
     return "台湾";
   } else {
     return para || "未知地区";
